@@ -13,6 +13,8 @@ export { DiskBlobStore } from './blobs-disk.js';
 export { S3BlobStore } from './blobs-s3.js';
 export type { S3BlobStoreOptions } from './blobs-s3.js';
 export { postgresDb } from './sql.js';
+/** Postgres in-process — the store dev and tests run on, this package's and its consumers' (apps/x core). */
+export { pgliteDb } from './sql-pglite.js';
 export type { SqlDb, SqlExecutor } from './sql.js';
 export type { Store, StoredEvent, StoredInvite, AssetRecord } from './store.js';
 export { SpaceHub } from './hub.js';
